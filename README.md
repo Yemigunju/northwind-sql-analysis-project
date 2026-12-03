@@ -1,6 +1,6 @@
 # Northwind SQL Analysis Project
 
-This repository packages a 10-question SQL analysis project based on the Northwind dataset. The uploaded Excel workbooks were reorganized into a cleaner project structure with separate folders for raw data extracts, SQL queries, visuals, and the original source workbooks.
+The project consists of 10 SQL queries covering Northwind customer distribution, data quality, business activity, revenue, product categories, customer value, supplier relationships and order fulfilment. The queries demonstrate practical SQL skills in data retrieval, aggregation, filtering, customer segmentation and business performance analysis, with results ranging from 1 to 91 records depending on the analysis.
 
 ## Project structure
 
@@ -120,11 +120,11 @@ northwind-sql-analysis-project/
 - The original Excel workbooks are preserved unchanged in `source_workbooks/`.
 - A helper script named `push_to_github.sh` is included for creating and pushing the repository with GitHub CLI.
 
-## Suggested GitHub repository name
+## GitHub repository name
 
 `northwind-sql-analysis-project`
 
-## Suggested commit message
+## Commit message
 
 `Initial commit - add Northwind SQL analysis project files`
 "# northwind-sql-analysis-project" 
